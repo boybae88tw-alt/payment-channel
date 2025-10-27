@@ -1,2 +1,5 @@
-# payment-channel
-Simple off chain payment channel settlement contract
+# Payment Channel
+
+Simplified payment channel example for instant microtransactions.
+
+**Keywords:** crypto blockchain web3 solidity defi payments
